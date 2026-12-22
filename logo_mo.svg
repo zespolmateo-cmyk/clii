@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -40 1200 760" width="1200" height="760">
+  <title>Mateo Audio – monogram MO</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#F5E9D3"/>
+      <stop offset="0.55" stop-color="#C9BFB0"/>
+      <stop offset="1" stop-color="#7D766D"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="45" flood-color="#E5A94C" flood-opacity="0.32"/>
+    </filter>
+    <clipPath id="shape"><path d="M35.00,625.00 L35.00,50.00 L247.50,50.00 L410.71,213.21 L322.32,301.60 L160.00,139.28 L160.00,625.00 Z"/><path d="M260.55,448.22 L571.89,136.89 A283.00,283.00 0 1 1 508.63,440.56 L614.01,335.18 A158.00,158.00 0 1 0 660.28,225.28 L260.55,625.00 Z"/></clipPath>
+  </defs>
+  <g filter="url(#glow)" fill="url(#metal)">
+    <path d="M35.00,625.00 L35.00,50.00 L247.50,50.00 L410.71,213.21 L322.32,301.60 L160.00,139.28 L160.00,625.00 Z"/>
+    <path d="M260.55,448.22 L571.89,136.89 A283.00,283.00 0 1 1 508.63,440.56 L614.01,335.18 A158.00,158.00 0 1 0 660.28,225.28 L260.55,625.00 Z"/>
+  </g>
+  <!-- fazowanie: refleks u góry/z lewej, cień u dołu/z prawej -->
+  <g clip-path="url(#shape)" fill="none">
+    <g transform="translate(-7,-7)" stroke="#3F3A33" stroke-opacity="0.8" stroke-width="16"><path d="M35.00,625.00 L35.00,50.00 L247.50,50.00 L410.71,213.21 L322.32,301.60 L160.00,139.28 L160.00,625.00 Z"/><path d="M260.55,448.22 L571.89,136.89 A283.00,283.00 0 1 1 508.63,440.56 L614.01,335.18 A158.00,158.00 0 1 0 660.28,225.28 L260.55,625.00 Z"/></g>
+    <g transform="translate(6,6)" stroke="#FFF8EA" stroke-opacity="0.85" stroke-width="11"><path d="M35.00,625.00 L35.00,50.00 L247.50,50.00 L410.71,213.21 L322.32,301.60 L160.00,139.28 L160.00,625.00 Z"/><path d="M260.55,448.22 L571.89,136.89 A283.00,283.00 0 1 1 508.63,440.56 L614.01,335.18 A158.00,158.00 0 1 0 660.28,225.28 L260.55,625.00 Z"/></g>
+  </g>
+  <g fill="none" stroke="#2B2722" stroke-opacity="0.8" stroke-width="4"><path d="M35.00,625.00 L35.00,50.00 L247.50,50.00 L410.71,213.21 L322.32,301.60 L160.00,139.28 L160.00,625.00 Z"/><path d="M260.55,448.22 L571.89,136.89 A283.00,283.00 0 1 1 508.63,440.56 L614.01,335.18 A158.00,158.00 0 1 0 660.28,225.28 L260.55,625.00 Z"/></g>
+</svg>
