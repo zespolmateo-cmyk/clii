@@ -1,0 +1,13 @@
+build/
+build-*/
+cmake-build-*/
+out/
+.vs/
+.vscode/
+.idea/
+JUCE/
+dist/
+zrzuty_windows/
+*.user
+*.suo
+.DS_Store
